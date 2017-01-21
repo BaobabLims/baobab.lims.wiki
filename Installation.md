@@ -1,1 +1,1 @@
-Installation procedure in progress!
+The documentation for installation is in progress!
