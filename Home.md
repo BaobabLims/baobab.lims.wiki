@@ -4,3 +4,6 @@ An open source Laboratory Management System designed to track information in hum
 
 ## Current release
 **Baobab LIMS 0.9** 2017-01-07
+
+## Documentation
+* [Installation](https://github.com/hocinebendou/baobab.lims/wiki/Installation)
