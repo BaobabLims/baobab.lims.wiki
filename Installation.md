@@ -4,10 +4,10 @@
   * [Download Plone 4.3 Unified Installer](#download-plone-43-unified-installer)
 
 ### Plone Installation
-This section present how to install Plone on Ubuntu Linux system. For other operating system installation check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process require root privileges and have some basic knowledge in working with Linux command lines using a Terminal. If you are not familiar with UNIX operating system, in general, read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php) 
+This help page shows how to install Plone on Ubuntu Linux system. For other operating system installation check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process require root privileges and have some basic knowledge in working with Linux command lines using a Terminal. If you are not familiar with UNIX operating system, in general, read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php) 
 
 #### Plone dependencies
-Plone framework to run correctly requires to install additional system packages. Without the packages Plone will not be compiled.
+Plone framework requires to run correctly the installation of additional system packages. Without those packages installed on the system Plone will not compile.
 
     sudo apt-get install build-essential gcc python-dev git-core libffi-dev
     sudo apt-get install libpcre3 libpcre3-dev autoconf libtool pkg-config
@@ -23,4 +23,8 @@ Depending in the option used for the download, the installer would be in `~/Down
 
     tar -xf Plone-4.3.11-UnifiedInstaller.tgz
 
+Change to the extracted folder, `cd Plone-4.3.11-UnifiedInstaller` in your terminal, and run the following command to install Plone.
 
+    ./install.sh --target=/usr/local/Plone --build-python zeo
+
+Where `--target` specify the path to the installation folder, `--build-python` add `Python` package to the system, this is optional if `Python` already exist and `zeo` install `Plone` as Client Server application.
