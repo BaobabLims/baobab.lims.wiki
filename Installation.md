@@ -2,6 +2,7 @@
 1. [Plone Installation](#plone-installation)
   * [Plone dependencies](#plone-dependencies)
   * [Download Plone 4.3 Unified Installer](#download-plone-43-unified-installer)
+  * [Install Plone](#install-plone)
 
 ### Plone Installation
 This help page shows how to install Plone on Ubuntu Linux system. For other operating system installation check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process require root privileges and have some basic knowledge in working with Linux command lines using a Terminal. If you are not familiar with UNIX operating system, in general, read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php) 
@@ -19,7 +20,10 @@ Baobab LIMS product is implemented and tested with Plone 4.3.11, released in 201
 
      wget --no-check-certificate https://launchpad.net/plone/4.3/4.3.11/+download/Plone-4.3.11-r1-UnifiedInstaller.tgz
    
-Depending in the option used for the download, the installer would be in `~/Downloads` directory if the download has been done from the Plone site. If we used the previous Linux command line the installer should be in the current directory. To continue the installation, in your terminal change to the directory of the downloaded file and run the following command line to unpack the archive file.
+Depending in the option used for the download, the installer would be in `~/Downloads` directory if the download has been done from the Plone site. If we used the previous Linux command line the installer should be in the current directory. 
+
+#### Install Plone
+To continue the installation, in your terminal change to the directory of the downloaded file and run the following command line to unpack the archive file.
 
     tar -xf Plone-4.3.11-UnifiedInstaller.tgz
 
