@@ -23,7 +23,7 @@ Baobab LIMS product is implemented and tested with Plone 4.3.11, released in 201
 Depending in the option used for the download, the installer would be in `~/Downloads` directory if the download has been done from the Plone site. If we used the previous Linux command line the installer should be in the current directory. 
 
 #### Install Plone
-To continue the installation, in your terminal change to the directory of the downloaded file and run the following command line to unpack the archive file.
+To continue the installation, in your terminal change directory to the folder containing the downloaded file and run the following command line to unpack the archive file.
 
     tar -xf Plone-4.3.11-UnifiedInstaller.tgz
 
