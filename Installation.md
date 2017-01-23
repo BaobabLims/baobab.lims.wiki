@@ -28,3 +28,4 @@ Change to the extracted folder, `cd Plone-4.3.11-UnifiedInstaller` in your termi
     ./install.sh --target=/usr/local/Plone --build-python zeo
 
 Where `--target` specify the path to the installation folder, `--build-python` add `Python` package to the system, this is optional if `Python` already exist and `zeo` install `Plone` as Client Server application.
+Run `./install.sh --help` to get the full list of available parameters and their meaning.
