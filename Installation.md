@@ -36,10 +36,17 @@ Where `--target` specify the path to the installation folder, `--build-python` a
 Run `./install.sh --help` to get the full list of available parameters and their meaning.
 
 ### Install Baobab LIMS
-In the new folder created `/usr/local/Plone` exists a `zeocluster` folder and this later contain `buildout.cfg` configuration file. Find the section beginning with eggs=, and add baobab.lims and bika.lims to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function as exist modules that reference other modules in Bika LIMS.
+In the new folder created `/usr/local/Plone` exists a folder named `zeocluster`. This folder contains `buildout.cfg` a configuration file. Find, in this file, the section beginning with eggs=, and add baobab.lims and bika.lims to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function as exist modules that reference other modules in Bika LIMS.
 
     eggs =
         Plone
         Pillow
         baobab.lims
         bika.lims
+
+If you are a developer and you intend to make changes to the source code, find the section beginning with `developer=` and add the path to your Baobab and Bika LIMS in your local machine. For example `src/baobab.lims` if baobab.lims clone into src folder in zeocluster folder of your Plone installation
+
+    developer =
+        src/baobab.lims
+        src/bika.lims
+
