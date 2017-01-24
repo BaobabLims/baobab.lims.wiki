@@ -52,3 +52,4 @@ If you are a developer and you intend to make changes to the source code, you ne
 
 Note, for now you need to switch to the `invetory` branch of bika.lims. This branch contains modifications needed by Baobab LIMS. In the future, a fork version of Bika LIMS will be created.
 
+Save the file, and then run `bin/buildout`.  Buildout will download and install all remaining dependencies.
