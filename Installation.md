@@ -51,7 +51,13 @@ If you are a developer and you intend to make changes to the source code, you ne
         src/baobab.lims
         src/bika.lims
 
-Note, for now you need to switch to the `invetory` branch of bika.lims. This branch contains modifications needed by Baobab LIMS. In the future, a fork version of Bika LIMS will be created.
+In production mode, add Biobab LIMS to the sources section in your configuration file. The sources will be automatically fetched to the src folder of your Plone installation.
+
+    [sources]
+    baobab.lims = git https://github.com/hocinebendou/b3a.biobank.git branch=master
+    bika.lims = git https://github.com/bikalabs/bika.lims.git branch=inventory
+
+Note for now you need to switch to the `invetory` branch of bika.lims. This branch contains modifications needed by Baobab LIMS. In the future, a fork version of Bika LIMS will be created.
 
 Save the file, and then run `bin/buildout`.  Buildout will download and install all remaining dependencies.
 > If you created a root installation using sudo, you will need to run buildout like this:
