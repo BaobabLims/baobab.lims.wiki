@@ -54,7 +54,7 @@ If you are a developer and you intend to make changes to the source code, you ne
 In production mode, add Biobab LIMS to the sources section in your configuration file. The sources will be automatically fetched to the src folder of your Plone installation.
 
     [sources]
-    baobab.lims = git https://github.com/hocinebendou/b3a.biobank.git branch=master
+    baobab.lims = git https://github.com/hocinebendou/baobab.lims.git branch=master
     bika.lims = git https://github.com/bikalabs/bika.lims.git branch=inventory
 
 Note for now you need to switch to the `invetory` branch of bika.lims. This branch contains modifications needed by Baobab LIMS. In the future, a fork version of Bika LIMS will be created.
@@ -79,3 +79,5 @@ If you installed Plone using a root installation, you will need to use the follo
     sudo -u plone_daemon bin/client1 fg
 
 Note any error messages, and take corrective action if required. If no errors are encountered, you can press Control+C to exit.
+
+Open a browser and go to [http://localhost:8080/](http://localhost:8080/) to start working.
