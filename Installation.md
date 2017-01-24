@@ -44,7 +44,7 @@ In the new folder created `/usr/local/Plone` exists a folder named `zeocluster`.
         baobab.lims
         bika.lims
 
-If you are a developer and you intend to make changes to the source code, to see your changes you need to add to the section `developer =` the path to your Baobab LIMS and Bika LIMS versions in your local machine. For example `src/baobab.lims` if baobab.lims cloned into zeocluster/src folder of your Plone installation
+If you are a developer and you intend to make changes to the source code, you need first add, to the section `developer =`, the path to your Baobab LIMS and Bika LIMS versions that you already cloned into your local machine. For example `src/baobab.lims` if baobab.lims cloned into zeocluster/src folder of your Plone installation
 
     developer =
         src/baobab.lims
