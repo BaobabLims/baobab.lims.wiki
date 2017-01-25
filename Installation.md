@@ -45,7 +45,7 @@ In the new folder created `/usr/local/Plone` exists another folder named `zeoclu
         baobab.lims
         bika.lims
 
-For developers that intend to make changes to the source code, you need first add to the section `developer =` the path, in your local machine, to your versions of Baobab LIMS and Bika LIMS. By convention it's preferable to put the source code in `zeocluster/src` of your Plone installation folder.
+For developers that intend to make changes to the source code, you need first add to the section `developer =` the path to your versions of Baobab LIMS and Bika LIMS that should be in your local machine. By convention it's preferable to put the source code in `zeocluster/src` of your Plone installation folder.
 
     developer =
         src/baobab.lims
