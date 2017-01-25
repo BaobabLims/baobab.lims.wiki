@@ -83,3 +83,5 @@ If you installed Plone using a root installation, you will need to use the follo
 Note any error messages, and take corrective action if required. If no errors are encountered, you can press Control+C to exit.
 
 Open this link [http://localhost:8080/](http://localhost:8080/) in your preferred browser and start working with Baobab LIMS. Enjoy it!
+
+In production mode, other important tools need to be installed and configured, like `Superviorctl` and `nginx`. Plone site has this [article](http://docs.plone.org/manage/deploying/production/ubuntu_production.html) detailing the process to follow that shows how to add those tools. 
