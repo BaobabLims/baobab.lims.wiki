@@ -80,4 +80,4 @@ If you installed Plone using a root installation, you will need to use the follo
 
 Note any error messages, and take corrective action if required. If no errors are encountered, you can press Control+C to exit.
 
-Open your preferred browser and go to [http://localhost:8080/](http://localhost:8080/) to start working with Baobab LIMS. Enjoy it!
+Open this link [http://localhost:8080/](http://localhost:8080/) in your preferred browser and start working with Baobab LIMS. Enjoy it!
