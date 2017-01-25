@@ -10,7 +10,7 @@
 This help page shows how to install Plone on Ubuntu Linux system. For an installation in an other operating system check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process requires root privileges and have some basic knowledge in working with Linux command lines using a Terminal. If you are not familiar with UNIX operating system, in general, read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php) 
 
 #### Plone dependencies
-To run correctly, `Plone` framework requires the installation of additional system packages. Without those packages installed in your Plone will not compile.
+To run correctly, `Plone` framework requires the installation of additional system packages. Without those packages available in your system Plone will not compile.
 
     sudo apt-get install build-essential gcc python-dev git-core libffi-dev
     sudo apt-get install libpcre3 libpcre3-dev autoconf libtool pkg-config
