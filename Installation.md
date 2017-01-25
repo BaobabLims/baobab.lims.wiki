@@ -37,7 +37,7 @@ where `--target` parameter used to specify the path to the installation folder, 
 Run `./install.sh --help` to get the full list of the available parameters and their meaning.
 
 ### Install Baobab LIMS
-In the new folder created `/usr/local/Plone` exists another folder named `zeocluster`. This folder contains `buildout.cfg` a configuration file. Find in this file, the section beginning with eggs=, and add baobab.lims and bika.lims to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function because of some modules in Baobab LIMS reference other modules in Bika LIMS.
+In the new folder created `/usr/local/Plone` exists another folder named `zeocluster`. This folder contains `buildout.cfg` a configuration file. Find in this file, the section beginning with eggs=, and add baobab.lims and bika.lims to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function. Some modules in Baobab LIMS reference other modules in Bika LIMS.
 
     eggs =
         Plone
@@ -45,11 +45,13 @@ In the new folder created `/usr/local/Plone` exists another folder named `zeoclu
         baobab.lims
         bika.lims
 
-If you are a developer and you intend to make changes to the source code, you need first add to the section `developer =` the path to your versions of Baobab LIMS and Bika LIMS that you got by git cloning them to your local machine. For example `src/baobab.lims` if baobab.lims cloned into zeocluster/src folder of your Plone installation
+For developers that intend to make changes to the source code, you need first add to the section `developer =` the path, in your local machine, to your versions of Baobab LIMS and Bika LIMS. By convention it's preferable to put the source code in `zeocluster/src` of your Plone installation folder.
 
     developer =
         src/baobab.lims
         src/bika.lims
+
+Use `git clone` or `fork` this project to have your own copy in your local machine. For any change that you judge interesting and useful for the community please create a Pull request to us or let us if you want to be a collaborator in Baobab LIMS project. 
 
 In production mode, add Biobab LIMS to the `sources` section of your configuration file. The sources will be automatically fetched to the src folder of your Plone installation.
 
