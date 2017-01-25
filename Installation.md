@@ -33,11 +33,11 @@ Change to the extracted folder `cd Plone-4.3.11-UnifiedInstaller` in your termin
 
     ./install.sh --target=/usr/local/Plone --build-python zeo
 
-where `--target` parameter used to specify the path to the installation folder, `--build-python` to add and build `Python` package in your system, this is optional if `Python` already exist and finally `zeo` option to install `Plone` as a Client-Server application.
+where `--target` parameter used to specify the path to the installation folder, `--build-python` to add and build `Python` package in your system, this is optional if `Python` already exist and finally `zeo` option to install `Plone` as a Client-Server application. Plone requires Python2.7 to work.
 Run `./install.sh --help` to get the full list of the available parameters and their meaning.
 
 ### Install Baobab LIMS
-In the new folder created `/usr/local/Plone` exists another folder named `zeocluster`. This folder contains `buildout.cfg` a configuration file. Find in this file, the section beginning with eggs=, and add baobab.lims and bika.lims to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function. Some modules in Baobab LIMS reference other modules in Bika LIMS.
+In the new folder created `/usr/local/Plone` exists another folder named `zeocluster`. This folder contains `buildout.cfg` configuration file. Find, in that file, the section beginning with eggs=, and add baobab.lims and bika.lims to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function. Some modules in Baobab LIMS reference other modules in Bika LIMS.
 
     eggs =
         Plone
