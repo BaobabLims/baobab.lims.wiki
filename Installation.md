@@ -45,21 +45,21 @@ In the new folder created `/usr/local/Plone` exists another folder named `zeoclu
         baobab.lims
         bika.lims
 
-For developers that intend to make changes to the source code, you need first add to the section `developer =` the path to your versions of Baobab LIMS and Bika LIMS that should be in your local machine. By convention it's preferable to put the source code in `zeocluster/src` of your Plone installation folder.
+For developers that intend to make changes to the source code, you need first add to the section `developer =` the path to your version of Baobab LIMS that should be in your local machine. By convention it's preferable to put the source code in `zeocluster/src` of your Plone installation folder.
 
     developer =
         src/baobab.lims
         src/bika.lims
 
-Use `git clone` or `fork` this project to have your own copy in your local machine. For any change that you judge interesting and useful for the community please create a Pull request to us or let us if you want to be a collaborator in Baobab LIMS project. 
+Use `git clone` or `fork` this project to have your own copy in your local machine. For any change that you judge interesting and useful for the community please create a Pull request to us then let us know if you want to become a collaborator in Baobab LIMS project. 
+
+**Note** for now you need to switch to the `inventory` branch of bika.lims. This branch contains modifications needed by Baobab LIMS. In the future, a fork version of Bika LIMS will be created and used instead of using a branch.
 
 In production mode, add Biobab LIMS to the `sources` section of your configuration file. The sources will be automatically fetched to the src folder of your Plone installation.
 
     [sources]
     baobab.lims = git https://github.com/hocinebendou/baobab.lims.git branch=master
     bika.lims = git https://github.com/bikalabs/bika.lims.git branch=inventory
-
-Note for now you need to switch to the `inventory` branch of bika.lims. This branch contains modifications needed by Baobab LIMS. In the future, a fork version of Bika LIMS will be created and used instead of using a branch.
 
 Save the file, and then run `bin/buildout`.  Buildout will download and install all remaining dependencies.
 > If you created a root installation using sudo, you will need to run buildout like this:
