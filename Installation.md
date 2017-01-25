@@ -18,7 +18,7 @@ To run correctly, `Plone` framework requires the installation of additional syst
     sudo apt-get install gnuplot libcairo2 libpango1.0-0 libgdk-pixbuf2.0-0
 
 #### Download Plone 4.3 Unified Installer
-Baobab LIMS product is implemented and tested with Plone 4.3.11, released in 2016-09-12. You can download Plone 4.3.x by visiting [Plone site](https://plone.org/download) and click on the Unified installer or use `wget` command line in your terminal with the path to the Plone version to install.
+The product Baobab LIMS is implemented and tested with Plone 4.3.11, a version released in 2016-09-12. You can download Plone 4.3.x by visiting [Plone site](https://plone.org/download) and click on the Unified installer or use `wget` command line in your terminal with the path to the Plone version to install.
 
      wget --no-check-certificate https://launchpad.net/plone/4.3/4.3.11/+download/Plone-4.3.11-r1-UnifiedInstaller.tgz
    
