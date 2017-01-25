@@ -4,7 +4,7 @@
   * [Download Plone 4.3 Unified Installer](#download-plone-43-unified-installer)
   * [Install Plone](#install-plone)
 2. [Install Baobab LIMS](#install-baobab-lims)
-3. [Run test](#run-test)
+3. [Test your installation](#test-your-installation)
 
 ### Plone Installation
 This help page shows how to install Plone on Ubuntu Linux system. For an installation in an other operating system check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process requires root privileges and have some basic knowledge in working with Linux command lines using a Terminal. If you are not familiar with UNIX operating system, in general, read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php) 
@@ -66,7 +66,7 @@ Save the file, and then run `bin/buildout`.  Buildout will download and install 
 
     sudo -u plone_buildout bin/buildout
 
-#### Run test
+#### Test your installation
 First, you will need to start the zeoserver (this is the database process).
 
     bin/zeoserver start
