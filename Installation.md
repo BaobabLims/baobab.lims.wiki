@@ -59,7 +59,7 @@ In production mode, add Biobab LIMS to the `sources` section of your configurati
 
     [sources]
     baobab.lims = git https://github.com/hocinebendou/baobab.lims.git branch=master
-    bika.lims = git https://github.com/bikalabs/bika.lims.git branch=inventory
+    bika.lims = git https://github.com/bikalabs/bika.lims.git branch=master
 
 Save the file, and then run `bin/buildout`.  Buildout will download and install all remaining dependencies.
 > If you created a root installation using sudo, you will need to run buildout like this:
