@@ -36,8 +36,10 @@ Change to the extracted folder `cd Plone-4.3.11-UnifiedInstaller` in your termin
 where `--target` parameter used to specify the path to the installation folder, `--build-python` to add and build `Python` package in your system, this is optional if `Python` already exist and finally `zeo` option to install `Plone` as a Client-Server application. Plone requires Python2.7 to work.
 Run `./install.sh --help` to get the full list of the available parameters and their meaning.
 
+**Note:** In production mode, prepend the the previous command line with `sudo` then run. 
+
 ### Install Baobab LIMS
-In the new folder created `/usr/local/Plone` exists another folder named `zeocluster`. This folder contains `buildout.cfg` configuration file. Find, in that file, the section beginning with eggs=, and add baobab.lims and bika.lims to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function. Some modules in Baobab LIMS reference other modules in Bika LIMS.
+In the new folder created `/usr/local/Plone` exists another folder named `zeocluster`. This folder contains `buildout.cfg` configuration file. Find in the configuration file, the section starting with eggs=, and add `baobab.lims` and `bika.lims` to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function. Some of modules in Baobab LIMS reference modules in Bika LIMS.
 
     eggs =
         Plone
@@ -51,10 +53,10 @@ Add to the section `developer =` the path to your version of Baobab LIMS and BIK
         src/baobab.lims
         src/bika.lims
 
-Use `git clone` or `fork` this project to have your own copy in your local machine. For developers, any change that you judge interesting and useful for the community please create a Pull request to us and let us know if you want to become a collaborator in the Baobab LIMS project. 
+Use `git clone` or `fork` this project to have your own copy in your local machine. For developers, any change in your source code that you judge interesting and useful for the community please create a Pull request to us and let us know if you want to become a collaborator in the Baobab LIMS project. 
 
-Save the file, and then run `bin/buildout`.  Buildout will download and install all remaining dependencies.
-> If you created a root installation using sudo, you will need to run buildout like this:
+Save the file, and run `bin/buildout`.  Buildout will download and install all the declared dependencies.
+> If you installed `Plone` as a root user i.e., using `sudo`, you should run the buildout command line with the user `plone_buildout`, this user is automatically created during the `Plone` installation:
 
     sudo -u plone_buildout bin/buildout
 
@@ -67,7 +69,7 @@ To start a Plone client debug mode, run this command:
 
     bin/client1 fg
 
-If you installed Plone using a root installation, you will need to use the following commands instead:
+If you installed Plone as a root user, you will need to use the following commands instead:
 
     sudo -u plone_daemon bin/zeoserver start
     sudo -u plone_daemon bin/client1 fg
