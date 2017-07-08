@@ -65,7 +65,7 @@ First, you will need to start the zeoserver (this is the database process).
 
     bin/zeoserver start
 
-To start a Plone client debug mode, run this command:
+To start a Plone client in debug mode, run this command:
 
     bin/client1 fg
 
