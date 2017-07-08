@@ -7,10 +7,10 @@
 3. [Test your installation](#test-your-installation)
 
 ### Plone Installation
-Here we describe how to install Plone on Ubuntu Linux system. For an installation in a different operating system check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process requires to have root privileges and a basic knowledge with Linux command lines using a Terminal. If you are not familiar with UNIX operating system, in general, read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php) 
+Here we describe how to install Plone on Ubuntu Linux system. For an installation in a different operating system check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process requires user to have root privileges and a basic knowledge with Linux command lines using a Terminal. If you are not familiar with UNIX operating system read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php) 
 
 #### Plone dependencies
-To run correctly, `Plone` framework requires the installation of additional system packages. Without those packages available in your system Plone will not compile.
+`Plone` framework requires the installation of additional system packages. Without those packages available in your system Plone will not compile.
 
     sudo apt-get install build-essential gcc python-dev git-core libffi-dev
     sudo apt-get install libpcre3 libpcre3-dev autoconf libtool pkg-config
@@ -18,7 +18,7 @@ To run correctly, `Plone` framework requires the installation of additional syst
     sudo apt-get install gnuplot libcairo2 libpango1.0-0 libgdk-pixbuf2.0-0
 
 #### Download Plone 4.3 Unified Installer
-The product Baobab LIMS is implemented and tested with Plone 4.3.11, a version released in 2016-09-12. You can download Plone 4.3.x by visiting [Plone site](https://plone.org/download) and click on the Unified installer of your choice or use `wget` command line in your terminal with the path to the Plone version to install.
+The product Baobab LIMS is implemented and tested with Plone 4.3.11, a version released in 2016-09-12. You can download Plone 4.3.x by visiting the [Plone site](https://plone.org/download). Select and click on the Unified installer of your choice or use `wget` command line in your terminal with the path to the Plone version to install.
 
      wget --no-check-certificate https://launchpad.net/plone/4.3/4.3.11/+download/Plone-4.3.11-r1-UnifiedInstaller.tgz
    
@@ -45,21 +45,13 @@ In the new folder created `/usr/local/Plone` exists another folder named `zeoclu
         baobab.lims
         bika.lims
 
-For developers that intend to make changes to the source code, you need first add to the section `developer =` the path to your version of Baobab LIMS that should be in your local machine. By convention it's preferable to put the source code in `zeocluster/src` of your Plone installation folder.
+Add to the section `developer =` the path to your version of Baobab LIMS and BIKA LIMS that should be already downloaded into your local machine. By convention it is preferable to put the source code in `zeocluster/src` of your Plone installation folder.
 
     developer =
         src/baobab.lims
         src/bika.lims
 
-Use `git clone` or `fork` this project to have your own copy in your local machine. For any change that you judge interesting and useful for the community please create a Pull request to us then let us know if you want to become a collaborator in Baobab LIMS project. 
-
-**Note** for now you need to switch to the `inventory` branch of bika.lims. This branch contains modifications needed by Baobab LIMS. In the future, a fork version of Bika LIMS will be created and used instead of using a branch.
-
-In production mode, add Biobab LIMS to the `sources` section of your configuration file. The sources will be automatically fetched to the src folder of your Plone installation.
-
-    [sources]
-    baobab.lims = git https://github.com/hocinebendou/baobab.lims.git branch=master
-    bika.lims = git https://github.com/bikalabs/bika.lims.git branch=master
+Use `git clone` or `fork` this project to have your own copy in your local machine. For developers, any change that you judge interesting and useful for the community please create a Pull request to us and let us know if you want to become a collaborator in the Baobab LIMS project. 
 
 Save the file, and then run `bin/buildout`.  Buildout will download and install all remaining dependencies.
 > If you created a root installation using sudo, you will need to run buildout like this:
