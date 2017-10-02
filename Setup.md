@@ -79,5 +79,38 @@ Enter the details of the laboratory and press ‘save’. Compulsory fields are 
 
 ![edit laboratory](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/edit_laboratory.png)
 
+Mouse over ‘Laboratory’ and select ‘Lab Contacts’
+Add a lab contact by selecting the ‘add’ button
 
+![lab contact](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/lab_contact.png)
 
+Enter the details of the lab contact and press ‘save’. Compulsory fields are indicated by a red square
+Select the ‘email, telephone,fax’ tab,enter the email address of the lab contact and press ‘save’.
+
+![save lab contact](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/save_lab_contact.png)
+
+Select ‘Login details’ 
+
+![login details](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/login_details.png)
+
+Enter the details of the user and press ‘save’
+
+![save save login details](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/save_login_details.png)
+
+![info login details](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/info_login_details.png)
+
+# An email will be sent to the users email address 
+
+![user account info](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/user_account_info.png)
+
+Select the link to activate the account and change the password
+![activate account](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/activate_account.png)
+
+Set the new password
+![set new password](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/set_new_password.png)
+
+Mouse over ‘Laboratory’ and select ‘Lab Departments’
+Add a lab department by selecting the ‘add’ button. Compulsory fields are indicated by a red square.
+![lab contact](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/lab_contact.png)
+
+Added users are now available to be selected.
