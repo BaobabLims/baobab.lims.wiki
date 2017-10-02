@@ -58,14 +58,14 @@ Add to the section `develop =` the path to your version of Baobab LIMS and BIKA 
 Use `git clone` or `fork` this project to have your own copy in your local machine. For developers, any change in your source code that you judge interesting and useful for the community please create a Pull request to us and let us know if you want to become a collaborator in the Baobab LIMS project. 
 
 If you use git clone cd into the src directory in zeocluster and run the clone command from there.
+
 for example:  git clone https://github.com/bikalabs/bika.lims.git
 
 Links below
-[Bika LIMS](https://github.com/bikalabs/bika.lims.git)
 
-[Baobab LIMS](https://github.com/BaobabLims/baobab.lims.git)
-
-[Graphite theme](https://github.com/BaobabLims/graphite.theme.git)
+[https://github.com/bikalabs/bika.lims.git](https://github.com/bikalabs/bika.lims.git)<br />
+[https://github.com/BaobabLims/baobab.lims.git](https://github.com/BaobabLims/baobab.lims.git)<br />
+[https://github.com/BaobabLims/graphite.theme.git](https://github.com/BaobabLims/graphite.theme.git)<br />
 
 Save the file, and run `bin/buildout`.  Buildout will download and install all the declared dependencies.
 > If you installed `Plone` as a root user i.e., using `sudo`, you should run the buildout command line with the user `plone_buildout`, this user is automatically created during the `Plone` installation:
