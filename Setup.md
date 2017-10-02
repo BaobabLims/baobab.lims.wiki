@@ -114,3 +114,48 @@ Add a lab department by selecting the ‘add’ button. Compulsory fields are in
 ![add department](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/add_department.png)
 
 Added users are now available to be selected.
+
+Set up your suppliers
+
+Mouse over the ‘management’ tab and select ‘Suppliers’
+
+![setup suppliers](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/setup_suppliers.png)
+
+Add a supplier by using the ‘Add’ button
+Enter the details of the supplier and press the ‘save’ . Compulsory fields are indicated by a red square.
+
+![add suppliers](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/add_suppliers.png)
+
+Once a supplier has been added, contacts, instruments and inventory orders associated with the supplier can be added. Note that products belonging to the supplier must be added using the ‘Products’ tab.
+Mouse over the ‘management’ tab and select ‘Products’
+Add a product by using the ‘Add’ button
+
+![add product](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/add_product.png)
+
+Enter the details of the product and press the ‘save’ . Compulsory fields are indicated by 
+Once products associated to suppliers have been added, the products are now available to be selected in the ‘Suppliers’ tab.
+
+![products avaiable](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/products_available.png)
+Added products are now available to be selected in 'Suppliers'.
+
+# Set up your instruments
+
+Mouse over the ‘Instruments’ tab and select ‘Instrument types’
+
+![instruments tab](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/instruments_tab.png)
+
+Add an instrument type by using the ‘Add’ button
+![add instrument button](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/add_instrument_button.png)
+
+Enter the details of the instrument type and press the ‘save’ . Compulsory fields are indicated by 
+
+![add instrument](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/add_instrument.png)
+The instrument type and the supplier can be selected from data which was previously added.
+
+Once an instrument has been added, a notification of expired calibration certification will appear and additional tabs will become available for editing. 
+
+![certificate expired](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/certificate_expired.png)
+
+Select the ‘Calibration Certificates’ tab and add a certification specifically related to the instrument using the ‘Add’ button.
+Enter the details of an instruments calibration and press ‘save’. Compulsory fields are indicated by a red square.
+If the calibration dates are current, the notification which occurred, will automatically be removed
