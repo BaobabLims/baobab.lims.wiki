@@ -62,7 +62,9 @@ for example:  git clone https://github.com/bikalabs/bika.lims.git
 
 Links below
 [Bika LIMS](https://github.com/bikalabs/bika.lims.git)
+
 [Baobab LIMS](https://github.com/BaobabLims/baobab.lims.git)
+
 [Graphite theme](https://github.com/BaobabLims/graphite.theme.git)
 
 Save the file, and run `bin/buildout`.  Buildout will download and install all the declared dependencies.
