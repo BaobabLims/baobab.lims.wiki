@@ -111,6 +111,6 @@ Set the new password
 
 Mouse over ‘Laboratory’ and select ‘Lab Departments’
 Add a lab department by selecting the ‘add’ button. Compulsory fields are indicated by a red square.
-![lab contact](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/lab_contact.png)
+![add department](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/add_department.png)
 
 Added users are now available to be selected.
