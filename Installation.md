@@ -7,7 +7,7 @@
 3. [Test your installation](#test-your-installation)
 
 ### Plone Installation
-Here we describe how to install Plone on Ubuntu Linux system. For an installation in a different operating system check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process requires user to have root privileges and a basic knowledge with Linux command lines using a Terminal. If you are not familiar with UNIX operating system read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php) 
+Here we describe how to install Plone on Ubuntu Linux system. For an installation in a different operating system check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process requires user to have root privileges and a basic knowledge with Linux command lines using a Terminal. If you are not familiar with UNIX operating system read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php) Please note that a single line must be complete at a time.
 
 #### Plone dependencies
 `Plone` framework requires the installation of additional system packages. Without those packages available in your system Plone will not compile.
@@ -18,7 +18,7 @@ Here we describe how to install Plone on Ubuntu Linux system. For an installatio
     sudo apt-get install gnuplot libcairo2 libpango1.0-0 libgdk-pixbuf2.0-0
 
 #### Download Plone 4.3 Unified Installer
-The product Baobab LIMS is implemented and tested with Plone 4.3.11, a version released in 2016-09-12. You can download Plone 4.3.x by visiting the [Plone site](https://plone.org/download). Select and click on the Unified installer of your choice or use `wget` command line in your terminal with the path to the Plone version to install.
+The product Baobab LIMS is implemented and tested with Plone 4.3.11, a version released in 2016-09-12. You can download Plone 4.3.x by visiting the [Plone site](https://plone.org/download). Select and click on the Unified installer of your choice or use `wget` command line in your terminal with the path to the Plone version to install.  Only Plone 4.3.11 can be used.
 
      wget --no-check-certificate https://launchpad.net/plone/4.3/4.3.11/+download/Plone-4.3.11-r1-UnifiedInstaller.tgz
    
@@ -44,16 +44,26 @@ In the new folder created `/usr/local/Plone` exists another folder named `zeoclu
     eggs =
         Plone
         Pillow
-        baobab.lims
         bika.lims
+        baobab.lims
+        graphite.theme
 
-Add to the section `developer =` the path to your version of Baobab LIMS and BIKA LIMS that should be already downloaded into your local machine. By convention it is preferable to put the source code in `zeocluster/src` of your Plone installation folder.
+Add to the section `develop =` the path to your version of Baobab LIMS and BIKA LIMS that should be already downloaded into your local machine. By convention it is preferable to put the source code in `zeocluster/src` of your Plone installation folder.
 
     develop =
-        src/baobab.lims
         src/bika.lims
+        src/baobab.lims
+        src/graphite.theme        
 
 Use `git clone` or `fork` this project to have your own copy in your local machine. For developers, any change in your source code that you judge interesting and useful for the community please create a Pull request to us and let us know if you want to become a collaborator in the Baobab LIMS project. 
+
+If you use git clone cd into the src directory in zeocluster and run the clone command from there.
+for example:  git clone https://github.com/bikalabs/bika.lims.git
+
+Links below
+[Bika LIMS](https://github.com/bikalabs/bika.lims.git)
+[Baobab LIMS](https://github.com/BaobabLims/baobab.lims.git)
+[Graphite theme](https://github.com/BaobabLims/graphite.theme.git)
 
 Save the file, and run `bin/buildout`.  Buildout will download and install all the declared dependencies.
 > If you installed `Plone` as a root user i.e., using `sudo`, you should run the buildout command line with the user `plone_buildout`, this user is automatically created during the `Plone` installation:
