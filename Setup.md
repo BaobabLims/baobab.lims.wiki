@@ -158,4 +158,76 @@ Once an instrument has been added, a notification of expired calibration certifi
 
 Select the ‘Calibration Certificates’ tab and add a certification specifically related to the instrument using the ‘Add’ button.
 Enter the details of an instruments calibration and press ‘save’. Compulsory fields are indicated by a red square.
-If the calibration dates are current, the notification which occurred, will automatically be removed
+If the calibration dates are current, the notification which occurred, will automatically be removed.
+
+>>>>>>>
+
+
+Set up your storage types
+Mouse over the ‘Management’ tab and select ‘Storage Types’
+![storage types tabs](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/storage_types_tab.png)
+
+Add a storage type by using the ‘Add’ button
+![add storage](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/add_storage_types_button.png)
+
+Enter the details of the storage type (e.g. a freezer) and press the ‘save’. Compulsory fields are indicated by 
+Set up your storage 
+Mouse over the ‘Management’ tab and select ‘Storage’
+![setup storage](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/setup_storage.png)
+
+Prefix text: such as room, shelf, box
+Leading zeros: denotes the prefix number
+ID sequence start: the number on which the prefix should start
+Number of items: How many units with the prefix must be created
+Storage unit type: become available once defined in the ‘Storage types’
+Department: becomes available once defined in the ‘departments’ section in ‘set up your laboratory’
+
+Enter the details of the storage and press ‘create storage units’
+
+
+Once a storage has been created, the storage unit can be selected and a hierarchical storage system can be created for each unit.
+Example: Room > Freezer > Shelf > Box > Position
+![storage hierarchy](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/storage_hierarchy.png)
+
+Select the ‘Room’ initially created. Enter the details of a new storage unit and press ‘create storage unit’
+
+Select a freezer storage unit that has been created. Enter the details of a new storage unit and press ‘create storage unit’
+![storage info](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/storage_info.png)
+
+Select a shelf storage unit that has been created. Enter the details of a new storage unit and press ‘create storage unit’
+![storage info](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/storage_info_2.png)
+
+At each level of a storage unit creating, space can be managed (ie. Spaces are assigned) or unmanaged (ie. Spaces are not allocated prior to storage). 
+
+# Managed storage
+Managed storage is used specifically for the storage maintenance of biospecimens. The process of creating managed storage is as follows;
+Navigate to the storage unit created in the previous step and select the ‘managed storage’ tab.
+![managed storage](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/managed_storage.png)
+
+Enter the details required to create managed storage and press ‘create storage’.
+By selecting the created storage unit, a list of created positions will be shown. In addition, a graphical display is available.
+![storage box](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/storage_box.png)
+
+
+![storage occupancy](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/storage_occupancy.png)
+
+By selecting a storage unit (a position within a box), the item may be reserved. When the item is reserved, the state of the item will change and this change will also be reflected in the graphical representation.
+
+
+![storage box selected](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/storage_box_selected.png)
+
+
+![storage occupancy](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/occupancy_2.png)
+
+The storage position can be freed by selecting the position and pressing ‘liberate’.
+
+
+![storage position liberate](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/storage_position_liberate.png)
+
+Unmanaged storage
+Unmanaged storage refers to locations for items such as inventory stock items that will be used in kit assembly. The process of creating unmanaged storage is as follows;
+Navigate to the storage unit created previously and select the ‘add new storage’ button. Navigate to the ‘unmanaged storage’ tab and enter the details of the storage. 
+In the example below, Room01 contains 3 shelves for storage of inventory items. The shelves are labeled from 1 to 3 and will contain stock items.
+
+
+![unmanaged storage](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/unmanaged_storage.png)
