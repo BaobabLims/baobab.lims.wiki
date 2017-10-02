@@ -40,3 +40,44 @@ This figure represents the homepage of the Graphite theme.  The graphite theme c
 
 ![Graphite homepage theme](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/graphite_homepage_theme.png)
 
+# Your Baobab distribution
+
+With your installation complete, you can now set up your site. Baobab LIMS requires that your site is set up before you can start to manage clients and projects and certain compulsory information is required for each step. As such, we recommend that you follow this setup section in a stepwise manner. 
+
+Go to <https://b3abiobank.sanbi.ac.za/Demo>
+
+
+This will open the homepage for your distribution. 
+Set up your mail settings
+
+As the administrator for the site, the mail settings will need to be configured, the page will display the following error.
+
+![No email setup error](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/no_mail_configured_error.png)
+
+To set up the mail settings select the ‘Mail control panel’ link in the error message. Alternatively, go to ‘site setup’ and select the ‘Mail’ tab.
+
+![site setup](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/site_setup.png)
+
+Click 'Mail'
+
+You will be automatically directed to the ‘Mail settings’ page where you will be required to enter the SMTP server address and will be able to set the administrator username and password. Ensure that all the required fields are completed and select ‘save and send test email’. 
+
+![mail settings page](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/mail_settings.png)
+
+Following successful set-up, you will receive an email confirming that the email server is working.
+
+![test email success](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/test_email_success.png)
+
+NOTE: For Gmail users, an error may occur due to the security settings on your Gmail account which will prevent sign-in from another device or app. 
+
+Please ensure that your Gmail settings permit the site to access your account. Use the following link to understand more; <https://support.google.com/accounts/answer/6010255>
+
+# Set up your laboratory
+
+Mouse over the ‘Laboratory’ Tab and select ‘Laboratory’
+Enter the details of the laboratory and press ‘save’. Compulsory fields are indicated by red squares.
+
+![edit laboratory](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/edit_laboratory.png)
+
+
+
