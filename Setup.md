@@ -52,13 +52,13 @@ Go to <https://b3abiobank.sanbi.ac.za/Demo>
 
 
 This will open the homepage for your distribution. 
-Set up your mail settings
+# Set up your mail settings
 
 As the administrator for the site, the mail settings will need to be configured, the page will display the following error.
 
 ![No email setup error](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/no_mail_configured_error.png)
 
-To set up the mail settings select the ‘Mail control panel’ link in the error message. Alternatively, go to ‘site setup’ and select the ‘Mail’ tab.
+To set up the mail settings select the ‘Mail control panel’ link in the error message. Alternatively, go to ‘site setup’ under Admin in the top right hand corner and select the ‘Mail’ tab.
 
 ![site setup](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/site_setup.png)
 
@@ -93,7 +93,9 @@ Select the ‘email, telephone,fax’ tab,enter the email address of the lab con
 
 ![save lab contact](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/save_lab_contact.png)
 
-Select ‘Login details’ 
+# Set up login details
+
+After saving the contact an edit and a login details tab will become available.  Select ‘Login details’.
 
 ![login details](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/login_details.png)
 
@@ -164,18 +166,17 @@ Select the ‘Calibration Certificates’ tab and add a certification specifical
 Enter the details of an instruments calibration and press ‘save’. Compulsory fields are indicated by a red square.
 If the calibration dates are current, the notification which occurred, will automatically be removed.
 
->>>>>>>
-
-
-Set up your storage types
+# Set up your storage types
 Mouse over the ‘Management’ tab and select ‘Storage Types’
 ![storage types tabs](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/storage_types_tab.png)
 
 Add a storage type by using the ‘Add’ button
 ![add storage](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/add_storage_types_button.png)
 
-Enter the details of the storage type (e.g. a freezer) and press the ‘save’. Compulsory fields are indicated by 
-Set up your storage 
+Enter the details of the storage type (e.g. a freezer) and press the ‘save’. Compulsory fields are indicated by a red square.
+
+# Set up your storage 
+
 Mouse over the ‘Management’ tab and select ‘Storage’
 ![setup storage](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/setup_storage.png)
 
