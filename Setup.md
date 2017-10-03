@@ -39,6 +39,7 @@ Select 'Add ons'
 Check the 'Graphite theme' and then click 'Activate'.
 
 This figure represents the homepage of the Graphite theme.  The graphite theme can be turned on and and off on the button to the left of the search box on the top menu bar. It is green when enabled and red when disabled.
+
 ![theme on or off](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/theme_on_off.png)
 
 ![Graphite homepage theme](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/graphite_homepage_theme.png)
