@@ -247,7 +247,8 @@ Add an analysis category by using the ‘Add’ button
 
 Enter the details of the analysis category and press the ‘save’. Compulsory fields are indicated by a red square
 
-Set up your Sample Type
+# Set up your Sample Type
+
 Mouse over the ‘Samples’ tab and select ‘Sample Types’
 ![samples tab](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/samples_tab.png)
 
