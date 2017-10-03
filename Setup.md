@@ -21,12 +21,14 @@ Select ‘Add Plone site’
 # Change the Baobab Theme
 
 The Baobab theme can be changed to the graphite theme. The graphite theme has an easy access navigation panel at the top of the page and a site map.
+![baobab theme tab](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/baobab_theme_tab.png)
 
 Follow the instructions below to change your theme;
 
 ![change baobab theme](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/change_baobab_theme.png)
 
 Select 'Admin', 'Site setup' in the top right corner.  Please note only admin privileges have access.
+![top right menu](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/top_right_menu.png)
 
 ![site setup](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/site_setup.png)
 
@@ -37,6 +39,7 @@ Select 'Add ons'
 Check the 'Graphite theme' and then click 'Activate'.
 
 This figure represents the homepage of the Graphite theme.  The graphite theme can be turned on and and off on the button to the left of the search box on the top menu bar. It is green when enabled and red when disabled.
+![theme on or off](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/theme_on_off.png)
 
 ![Graphite homepage theme](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/graphite_homepage_theme.png)
 
