@@ -231,3 +231,56 @@ In the example below, Room01 contains 3 shelves for storage of inventory items. 
 
 
 ![unmanaged storage](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/unmanaged_storage.png)
+
+# Set up your analysis category
+
+Mouse over the ‘Workflow’ tab and select ‘Analysis category’
+![analysis category tab](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/analysis_category_tab.png)
+
+Add an analysis category by using the ‘Add’ button
+![analysis category add button](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/analysis_category_add_button.png)
+
+Enter the details of the analysis category and press the ‘save’. Compulsory fields are indicated by a red square
+
+Set up your Sample Type
+Mouse over the ‘Samples’ tab and select ‘Sample Types’
+![samples tab](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/samples_tab.png)
+
+Add a sample type by using the ‘Add’ button
+![samples types add button](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/samples_types_add_button.png)
+
+Enter the details of the sample type and press the ‘save’. Compulsory fields are indicated by a red square
+
+
+# Set up your other parameters
+
+Once all the above categories have been set up, all other categories can be set up. These can be managed by simply selecting the category and adding information using the ‘Add’ button. Enter details related to the category and press the ‘save’ button.  Compulsory fields are indicated by red square.
+
+## Other categories to be set up include;
+
+### Workflow tab
+1. Methods
+2. Calculations
+3. Analysis specifications
+4. Analysis services
+5. AR priorities
+
+### Samples tab
+6. Biospecimens
+7. Sampling deviations
+
+### Management tab
+8. Stock items
+9. Kit templates
+
+### Instruments tab
+10. Methods 
+11. Calculations
+
+### Accounting tab
+12. Statements
+13. Price list
+
+### Other tab
+14. Attachment types
+
