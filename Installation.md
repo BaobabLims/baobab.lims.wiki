@@ -18,11 +18,11 @@ Here we describe how to install Plone on Ubuntu Linux system. For an installatio
     sudo apt-get install gnuplot libcairo2 libpango1.0-0 libgdk-pixbuf2.0-0
 
 #### Download Plone 4.3 Unified Installer
-The product Baobab LIMS is implemented and tested with Plone 4.3.11, a version released in 2016-09-12. You can download Plone 4.3.x by visiting the [Plone site](https://plone.org/download). Select and click on the Unified installer of your choice or use `wget` command line in your terminal with the path to the Plone version to install.  Only Plone 4.3.11 can be used.
+The product Baobab LIMS is implemented and tested with Plone 4.3.11, a version released in 2016-09-12. You can download Plone 4.3.x by visiting the [Plone site](https://plone.org/download). Select and click on the Unified installer of your choice or use `wget` command line in your terminal with the path to the Plone version to install.  Only Plone 4.3.11 can be used.  Version 5 is available but will not work.
 
      wget --no-check-certificate https://launchpad.net/plone/4.3/4.3.11/+download/Plone-4.3.11-r1-UnifiedInstaller.tgz
    
-Depending in the option used for the download, the installer would be in `~/Downloads` directory if the download has been done from the Plone site. If the second option rather used i.e, the `wget` command line, the installer should be downloaded into the current directory. 
+Depending in the option used for the download, the installer would be in the `~/Downloads` directory if the download has been done from the Plone site. If the second option rather used i.e, the `wget` command line, the installer should be downloaded into the current directory. 
 
 #### Install Plone
 To continue the installation, in your terminal change directory into the folder containing the downloaded file then run the following command line to unpack the archive file.
@@ -33,7 +33,7 @@ Change to the extracted folder `cd Plone-4.3.11-UnifiedInstaller` in your termin
 
     ./install.sh --target=/usr/local/Plone --build-python zeo
 
-where `--target` parameter used to specify the path to the installation folder, `--build-python` to add and build `Python` package in your system, this is optional if `Python` already exist and finally `zeo` option to install `Plone` as a Client-Server application. Plone requires Python2.7 to work.
+where `--target` is the parameter used to specify the path to the installation folder, `--build-python` to add and build `Python` package in your system, this is optional if `Python` already exist and finally `zeo` is the option to install `Plone` as a Client-Server application. Plone requires Python2.7 to work.
 Run `./install.sh --help` to get the full list of the available parameters and their meaning.
 
 **Note:** In production mode, prepend the the previous command line with `sudo` then run. 
