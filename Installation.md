@@ -7,7 +7,7 @@
 3. [Test your installation](#test-your-installation)
 
 ### Plone Installation
-Here we describe how to install Plone on Ubuntu Linux system. For an installation in a different operating system check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process requires user to have root privileges and a basic knowledge with Linux command lines using a Terminal. If you are not familiar with UNIX operating system read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php) Please note that a single line must be complete at a time.
+Here we describe how to install Plone on Ubuntu Linux system. For an installation in a different operating system check the Plone online documentation, [here](http://docs.plone.org/4/en/manage/installing/installation.html). The installation process requires user to have root privileges and a basic knowledge with Linux command lines using a Terminal. If you are not familiar with UNIX operating system read this tutorial [Linux shell tutorial](http://linuxcommand.org/learning_the_shell.php).  Please note that a single line must be complete at a time.
 
 #### Plone dependencies
 `Plone` framework requires the installation of additional system packages. Without those packages available in your system Plone will not compile.
@@ -27,9 +27,9 @@ Depending in the option used for the download, the installer would be in the `~/
 #### Install Plone
 To continue the installation, in your terminal change directory into the folder containing the downloaded file then run the following command line to unpack the archive file.
 
-    tar -xf Plone-4.3.11-UnifiedInstaller.tgz
+    tar -xf Plone-4.3.11-r1-UnifiedInstaller.tgz
 
-Change to the extracted folder `cd Plone-4.3.11-UnifiedInstaller` in your terminal, and run this next command to install Plone
+Change to the extracted folder `cd Plone-4.3.11-r1-UnifiedInstaller` in your terminal, and run this next command to install Plone
 
     ./install.sh --target=/usr/local/Plone --build-python zeo
 
