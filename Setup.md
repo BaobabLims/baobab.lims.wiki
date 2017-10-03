@@ -26,7 +26,7 @@ Follow the instructions below to change your theme;
 
 ![change baobab theme](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/change_baobab_theme.png)
 
-Select 'Admin', 'Site setup'.  Please note only admin privileges has access
+Select 'Admin', 'Site setup' in the top right corner.  Please note only admin privileges have access.
 
 ![site setup](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/site_setup.png)
 
