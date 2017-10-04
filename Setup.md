@@ -13,8 +13,8 @@ Note: For more additional resources, use the following links<br />
 
 # Install your Baobab Distribution
 
-Go to <https://&lt;IP server address&gt;/manage_main> (
-Select ‘Add Plone site’
+Go to ![https://&lt;IP server address&gt;/manage_main]() (
+Select ‘Add Plone site’)
 
 ![steps to add a plone site](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/install_baobab_distribution.png)
 
