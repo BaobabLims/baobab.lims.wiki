@@ -13,7 +13,7 @@ Note: For more additional resources, use the following links<br />
 
 # Install your Baobab Distribution
 
-Go to <https://b3abiobank.sanbi.ac.za/manage_main> (
+Go to <https://<IP server address>/manage_main> (
 Select ‘Add Plone site’
 
 ![steps to add a plone site](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/install_baobab_distribution.png)
@@ -48,7 +48,7 @@ This figure represents the homepage of the Graphite theme.  The graphite theme c
 
 With your installation complete, you can now set up your site. Baobab LIMS requires that your site is set up before you can start to manage clients and projects and certain compulsory information is required for each step. As such, we recommend that you follow this setup section in a stepwise manner. 
 
-Go to <https://b3abiobank.sanbi.ac.za/Demo>
+Go to <https://<IP server address>/Demo>
 
 
 This will open the homepage for your distribution. 
