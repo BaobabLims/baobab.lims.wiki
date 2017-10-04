@@ -48,7 +48,7 @@ This figure represents the homepage of the Graphite theme.  The graphite theme c
 
 With your installation complete, you can now set up your site. Baobab LIMS requires that your site is set up before you can start to manage clients and projects and certain compulsory information is required for each step. As such, we recommend that you follow this setup section in a stepwise manner. 
 
-Go to <https://&lt;IP server address&gt;/Demo>
+Go to ![https://&lt;IP server address&gt;/Demo]()
 
 
 This will open the homepage for your distribution. 
