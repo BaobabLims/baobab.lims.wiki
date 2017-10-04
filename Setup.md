@@ -1,4 +1,4 @@
-[baobab setup manual](https://docs.google.com/viewer?url=https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/Baobab_SETUPmanual.pdf)
+https://docs.google.com/viewer?url=https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/Baobab_SETUPmanual.pdf
 
 ![baobab setup manual](https://github.com/BaobabLims/baobab.lims/blob/master/baobab/lims/skins/baobab_lims/Baobab_SETUPmanual.pdf)
 
