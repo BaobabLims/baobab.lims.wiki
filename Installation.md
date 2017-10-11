@@ -63,7 +63,7 @@ for example:  git clone https://github.com/BaobabLims/bika.lims.git
 
 Links below
 
-[https://github.com/bikalabs/bika.lims.git](https://github.com/BaobabLims/bika.lims.git)<br />
+[https://github.com/BaobabLims/bika.lims.git](https://github.com/BaobabLims/bika.lims.git)<br />
 [https://github.com/BaobabLims/baobab.lims.git](https://github.com/BaobabLims/baobab.lims.git)<br />
 [https://github.com/BaobabLims/graphite.theme.git](https://github.com/BaobabLims/graphite.theme.git)<br />
 
