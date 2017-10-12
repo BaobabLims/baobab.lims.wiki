@@ -7,3 +7,4 @@ An open source Laboratory Management System designed to track information in hum
 
 ## Content
 * [Installation](https://github.com/hocinebendou/baobab.lims/wiki/Installation)
+* [Setup](https://github.com/BaobabLims/baobab.lims/wiki/Setup)
