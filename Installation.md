@@ -70,7 +70,7 @@ Links below
 Save the file, and run `bin/buildout`.  Buildout will download and install all the declared dependencies.
 > If you installed `Plone` as a root user i.e., using `sudo`, you should run the buildout command line with the user `plone_buildout`, this user is automatically created during the `Plone` installation:
 
-Add the following line to the buildout file:
+Add the following line to the buildout file.  add it in the buildout section: 
 index = https://pypi.python.org/simple/
 because of the below warning.
 
