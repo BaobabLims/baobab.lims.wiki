@@ -70,6 +70,19 @@ Links below
 Save the file, and run `bin/buildout`.  Buildout will download and install all the declared dependencies.
 > If you installed `Plone` as a root user i.e., using `sudo`, you should run the buildout command line with the user `plone_buildout`, this user is automatically created during the `Plone` installation:
 
+Add the following line to the buildout file:
+index = https://pypi.python.org/simple/
+because of the below warning.
+
+Warning
+
+If you encounter the packages not found issue, add the following line, issue related to this: https://github.com/BaobabLims/baobab.lims/issues/55
+
+index = https://pypi.python.org/simple/
+
+Add the above line in the [buildout] section.
+
+
     sudo -u plone_buildout bin/buildout
 
 #### Test your installation
