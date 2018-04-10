@@ -16,6 +16,7 @@ Here we describe how to install Plone on Ubuntu Linux system. For an installatio
     sudo apt-get install libpcre3 libpcre3-dev autoconf libtool pkg-config
     sudo apt-get install zlib1g-dev libssl-dev libexpat1-dev libxslt1.1
     sudo apt-get install gnuplot libcairo2 libpango1.0-0 libgdk-pixbuf2.0-0
+    sudo apt-get install libxml2-dev libxslt1-dev
 
 #### Download Plone 4.3 Unified Installer
 The product Baobab LIMS is implemented and tested with Plone 4.3.11, a version released in 2016-09-12. You can download Plone 4.3.x by visiting the [Plone site](https://plone.org/download). Select and click on the Unified installer of your choice or use `wget` command line in your terminal with the path to the Plone version to install.  Only Plone 4.3.11 can be used.  Version 5 is available but will not work.
