@@ -54,7 +54,22 @@ Add to the section `develop =` the path to your version of Baobab LIMS and BIKA 
     develop =
         src/bika.lims
         src/baobab.lims
-        src/graphite.theme        
+        src/graphite.theme     
+
+
+Add the following line to the buildout file.  add it in the buildout section: 
+index = https://pypi.python.org/simple/
+because of the below warning.
+
+Warning
+
+If you encounter the packages not found issue, add the following line, issue related to this: https://github.com/BaobabLims/baobab.lims/issues/55
+
+index = https://pypi.python.org/simple/
+
+Add the above line in the [buildout] section.   
+
+Save the file
 
 Use `git clone` or `fork` this project to have your own copy in your local machine. For developers, any change in your source code that you judge interesting and useful for the community please create a Pull request to us and let us know if you want to become a collaborator in the Baobab LIMS project. 
 
@@ -68,20 +83,9 @@ Links below
 [https://github.com/BaobabLims/baobab.lims.git](https://github.com/BaobabLims/baobab.lims.git)<br />
 [https://github.com/BaobabLims/graphite.theme.git](https://github.com/BaobabLims/graphite.theme.git)<br />
 
-Save the file, and run `bin/buildout`.  Buildout will download and install all the declared dependencies.
+Run `bin/buildout`.  Buildout will download and install all the declared dependencies.
 > If you installed `Plone` as a root user i.e., using `sudo`, you should run the buildout command line with the user `plone_buildout`, this user is automatically created during the `Plone` installation:
 
-Add the following line to the buildout file.  add it in the buildout section: 
-index = https://pypi.python.org/simple/
-because of the below warning.
-
-Warning
-
-If you encounter the packages not found issue, add the following line, issue related to this: https://github.com/BaobabLims/baobab.lims/issues/55
-
-index = https://pypi.python.org/simple/
-
-Add the above line in the [buildout] section.
 
 
     sudo -u plone_buildout bin/buildout
