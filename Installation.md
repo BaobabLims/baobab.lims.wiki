@@ -65,9 +65,10 @@ Warning
 
 If you encounter the packages not found issue, add the following line, issue related to this: https://github.com/BaobabLims/baobab.lims/issues/55
 
-index = https://pypi.python.org/simple/
+In the [buildout] section add the below line.
 
-Add the above line in the [buildout] section.   
+    index = https://pypi.python.org/simple/
+   
 Save the file
 
 ### Check out the bika, baobab and graphite code bases from GitHub
