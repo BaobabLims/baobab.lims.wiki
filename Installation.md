@@ -87,7 +87,11 @@ Links below
 [https://github.com/BaobabLims/baobab.lims.git](https://github.com/BaobabLims/baobab.lims.git)<br />
 [https://github.com/BaobabLims/graphite.theme.git](https://github.com/BaobabLims/graphite.theme.git)<br />
 
-Run `bin/buildout`.  Buildout will download and install all the declared dependencies.
+Exit out of the src directory and back into the zeocluster directory and run the  `bin/buildout` command.  Buildout will download and install all the declared dependencies.
+
+    cd ..
+    bin/buildout
+
 > If you installed `Plone` as a root user i.e., using `sudo`, you should run the buildout command line with the user `plone_buildout`, this user is automatically created during the `Plone` installation:
 
 
