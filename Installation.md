@@ -68,14 +68,18 @@ If you encounter the packages not found issue, add the following line, issue rel
 index = https://pypi.python.org/simple/
 
 Add the above line in the [buildout] section.   
+Save the file
 
-### Save the file
+### Check out the bika, baobab and graphite code bases from GitHub
 
 Use `git clone` or `fork` this project to have your own copy in your local machine. For developers, any change in your source code that you judge interesting and useful for the community please create a Pull request to us and let us know if you want to become a collaborator in the Baobab LIMS project. 
 
-If you use git clone cd into the src directory in zeocluster and run the clone command from there.
+Change directory into the src directory in zeocluster and run the clone command from there. 
+`cd src`
 
-for example:  git clone https://github.com/BaobabLims/bika.lims.git
+    git clone https://github.com/BaobabLims/bika.lims.git
+    git clone https://github.com/BaobabLims/baobab.lims.git
+    git clone https://github.com/BaobabLims/graphite.theme.git
 
 Links below
 
