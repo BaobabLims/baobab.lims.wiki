@@ -74,9 +74,9 @@ Save the file
 
 Use `git clone` or `fork` this project to have your own copy in your local machine. For developers, any change in your source code that you judge interesting and useful for the community please create a Pull request to us and let us know if you want to become a collaborator in the Baobab LIMS project. 
 
-Change directory into the src directory in zeocluster and run the clone command from there. 
-`cd src`
+Change directory into zeocluster/src and run the git clone command from there. 
 
+    cd src
     git clone https://github.com/BaobabLims/bika.lims.git
     git clone https://github.com/BaobabLims/baobab.lims.git
     git clone https://github.com/BaobabLims/graphite.theme.git
