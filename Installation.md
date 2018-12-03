@@ -69,7 +69,7 @@ index = https://pypi.python.org/simple/
 
 Add the above line in the [buildout] section.   
 
-Save the file
+### Save the file
 
 Use `git clone` or `fork` this project to have your own copy in your local machine. For developers, any change in your source code that you judge interesting and useful for the community please create a Pull request to us and let us know if you want to become a collaborator in the Baobab LIMS project. 
 
