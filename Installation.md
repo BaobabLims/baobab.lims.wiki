@@ -68,7 +68,12 @@ If you encounter the packages not found issue, add the following line, issue rel
 In the [buildout] section add the below line.
 
     index = https://pypi.python.org/simple/
-   
+
+It will also be useful to add the following lines to the bottom of the `buildout.cfg` file:
+    
+    Products.AdvancedQuery = 3.0.4
+    cairocffi = 0.9.0
+
 Save the file
 
 ### Check out the bika, baobab and graphite code bases from GitHub
