@@ -34,10 +34,16 @@ Change to the extracted folder `cd Plone-4.3.11-r1-UnifiedInstaller` in your ter
 
     ./install.sh --target=/usr/local/Plone --build-python zeo
 
-where `--target` is the parameter used to specify the path to the installation folder, `--build-python` to add and build `Python` package in your system, this is optional if `Python` already exist and finally `zeo` is the option to install `Plone` as a Client-Server application. Plone requires Python2.7 to work.
+where `--target` is the parameter used to specify the **path to the installation folder**, `--build-python` to add and build `Python` package in your system, this is optional if `Python` already exist and finally `zeo` is the option to install `Plone` as a Client-Server application. Plone requires Python2.7 to work.
 Run `./install.sh --help` to get the full list of the available parameters and their meaning.
 
-**Note:** In production mode, prepend the the previous command line with `sudo` then run. 
+**Note:** Some package issues with Python from the UnifiedInstaller may occur. It is advisable to use your system `Python 2.7.x`. In this case, run the installation command as follows;
+
+    ./install.sh --target=/usr/local/Plone --with-python=$(which python2.7) zeo
+
+**Note:** In production mode, prepend the the previous command line with `sudo` then run.
+
+
 
 ### Install Baobab LIMS
 In the new folder created `/usr/local/Plone` exists another folder named `zeocluster`. This folder contains `buildout.cfg` configuration file. Find in the configuration file, the section starting with eggs=, and add `baobab.lims` and `bika.lims` to the existing entries. Bika LIMS is a dependency that Baobab LIMS needs to function. Some of modules in Baobab LIMS reference modules in Bika LIMS.
@@ -61,7 +67,7 @@ Add the following line to the buildout file.  add it in the buildout section:
 index = https://pypi.python.org/simple/
 because of the below warning.
 
-Warning
+**Warning**
 
 If you encounter the packages not found issue, add the following line, issue related to this: https://github.com/BaobabLims/baobab.lims/issues/55
 
@@ -93,6 +99,11 @@ Links below
 [https://github.com/BaobabLims/baobab.lims.git](https://github.com/BaobabLims/baobab.lims.git)<br />
 [https://github.com/BaobabLims/graphite.theme.git](https://github.com/BaobabLims/graphite.theme.git)<br />
 
+**Note:** Please ensure that you have the correct permissions for the installation folder. 
+Running this command will provide full permissions for the installation
+
+    sudo chmod -R 777 /usr/local/Plone
+
 Exit out of the src directory and back into the zeocluster directory and run the  `bin/buildout` command.  Buildout will download and install all the declared dependencies.
 
     cd ..
@@ -101,8 +112,15 @@ Exit out of the src directory and back into the zeocluster directory and run the
 > If you installed `Plone` as a root user i.e., using `sudo`, you should run the buildout command line with the user `plone_buildout`, this user is automatically created during the `Plone` installation:
 
 
-
     sudo -u plone_buildout bin/buildout
+
+**Warning**
+If you experience issues with the xlsxwriter additional packages will need to be installed. This can be done using the following commands;
+
+    cd /usr/local/Plone/Python2.7
+    sudo wget https://bootstrap.pypa.io/get-pip.py
+    sudo bin/python get-pip.py
+    sudo bin/python -m pip install xlsxwriter
 
 #### Test your installation
 First, you will need to start the zeoserver (this is the database process).
