@@ -1,4 +1,4 @@
-> > ## 1.  Install Miniconda
+## 1.  Install Miniconda
 
 1.   $ wget https://repo.anaconda.com/miniconda/Miniconda2-latest-Linux-x86_64.sh
 2.   $ bash /home/baobab/Miniconda2-latest-Linux-x86_64.sh
