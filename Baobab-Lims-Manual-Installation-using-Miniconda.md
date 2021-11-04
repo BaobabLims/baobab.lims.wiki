@@ -52,6 +52,9 @@ develop =
   </pre>
 </div>  
 
+<div class="snippet-clipboard-content position-relative overflow-auto">
+<pre>
+<code>
 [versions]
 zc.buildout =
 setuptools =
@@ -65,6 +68,9 @@ buildout.sanitycheck = 1.0.2
 collective.recipe.backup = 4.0
 plone.recipe.unifiedinstaller = 4.3.2
 Products.DCWorkflow = 2.2.4
+    </code>
+  </pre>
+</div>  
 
 
 ## 7.  Upgrade pip, setuptools and zc.buildout
@@ -73,13 +79,20 @@ Products.DCWorkflow = 2.2.4
 
 $ cd /home/baobab/baobablims
 $ cat << EOF > requirements.txt
+<div class="snippet-clipboard-content position-relative overflow-auto">
+  <pre>
+    <code>
 setuptools==39.2.0
 zc.buildout==2.13.2
 pip==19.3.1
 EOF
-1.  which pip
+    </code>
+  </pre>
+</div>  
+
+2.  which pip
 /home/baobab/miniconda2/envs/baobab/bin/pip
-1.  $ pip install -r requirements.txt
+3.  $ pip install -r requirements.txt
 
 ## 8.  Run buildout
 
@@ -88,5 +101,5 @@ EOF
 
 ## 9.  Start baobab
 
-1.  bin/instance fg
+1.  bin/instance fg   <br/>
 2019-09-14 09:59:44 INFO Zope Ready to handle requests
