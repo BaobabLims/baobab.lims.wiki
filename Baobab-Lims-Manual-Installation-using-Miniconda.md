@@ -35,16 +35,16 @@ $ which python
 
 1.   $ cd /home/baobab/baobablims
 1.   $ vim buildout.cfg
-> eggs = 
->     Plone
->     Pillow
->     bika.lims
->     baobab.lims
->     graphite.theme
-> develop = 
->     src/bika.lims
->     src/baobab.lims
->     src/graphite.theme
+eggs = <br />
+    Plone  <br />
+    Pillow  <br />
+    bika.lims  <br />
+    baobab.lims  <br />
+    graphite.theme  <br />
+develop = <br />
+    src/bika.lims  <br />
+    src/baobab.lims  <br />
+    src/graphite.theme  <br />
 
 [versions]
 zc.buildout =
