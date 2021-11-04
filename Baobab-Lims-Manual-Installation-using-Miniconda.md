@@ -1,4 +1,4 @@
-## 1.  Install Miniconda
+> > ## 1.  Install Miniconda
 
 1.   $ wget https://repo.anaconda.com/miniconda/Miniconda2-latest-Linux-x86_64.sh
 2.   $ bash /home/baobab/Miniconda2-latest-Linux-x86_64.sh
@@ -35,16 +35,16 @@ $ which python
 
 1.   $ cd /home/baobab/baobablims
 1.   $ vim buildout.cfg
-eggs = 
-    Plone
-    Pillow
-    bika.lims
-    baobab.lims
-    graphite.theme
-develop = 
-    src/bika.lims
-    src/baobab.lims
-    src/graphite.theme
+> eggs = 
+>     Plone
+>     Pillow
+>     bika.lims
+>     baobab.lims
+>     graphite.theme
+> develop = 
+>     src/bika.lims
+>     src/baobab.lims
+>     src/graphite.theme
 
 [versions]
 zc.buildout =
