@@ -1,13 +1,13 @@
 ## 1.  Install Miniconda
 
-1.1   $ wget https://repo.anaconda.com/miniconda/Miniconda2-latest-Linux-x86_64.sh
-1.2  $ bash /home/baobab/Miniconda2-latest-Linux-x86_64.sh
-1.3  $ source /home/baobab/.bashrc
+1.   $ wget https://repo.anaconda.com/miniconda/Miniconda2-latest-Linux-x86_64.sh
+2.   $ bash /home/baobab/Miniconda2-latest-Linux-x86_64.sh
+3.   $ source /home/baobab/.bashrc
 
 ## 2.  Create a new Python environment and activate the environment.
 
-1.1  $ conda create –name baobab senaite python=2.7
-1.2  $ conda activate baobab
+1.  $ conda create –name baobab senaite python=2.7
+1.  $ conda activate baobab
 
 You can test to see which python is in use
 $ which python
