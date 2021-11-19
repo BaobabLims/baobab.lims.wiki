@@ -6,7 +6,7 @@
 
 ## 2.  Create a new Python environment and activate the environment.
 
-1.  $ conda create –name baobab senaite python=2.7
+1.  $ conda create –name baobab python=2.7
 1.  $ conda activate baobab
 
 You can test to see which python is in use
