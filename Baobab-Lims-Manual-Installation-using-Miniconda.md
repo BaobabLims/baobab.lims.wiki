@@ -3,10 +3,11 @@
 1.   $ wget https://repo.anaconda.com/miniconda/Miniconda2-latest-Linux-x86_64.sh
 2.   $ bash /home/baobab/Miniconda2-latest-Linux-x86_64.sh
 3.   $ source /home/baobab/.bashrc
+4.   $ source /home/baobab/miniconda2/bin/activate
 
 ## 2.  Create a new Python environment and activate the environment.
 
-1.  $ conda create –name baobab python=2.7
+1.  $ conda create --name baobab python=2.7
 1.  $ conda activate baobab
 
 You can test to see which python is in use
