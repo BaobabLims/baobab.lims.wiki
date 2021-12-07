@@ -30,7 +30,7 @@ $ which python
 
 ## 5.  Install Plone
 
-1.  $ ./install.sh standalone --target=/home/baobab --instance=baobablims –password=admin
+1.  $ ./install.sh standalone --target=/home/baobab --instance=baobablims --password=admin
 
 ## 6.  Prepare buildout.cfg file
 
