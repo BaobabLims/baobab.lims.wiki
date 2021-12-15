@@ -95,12 +95,20 @@ EOF
 /home/baobab/miniconda2/envs/baobab/bin/pip
 3.  $ pip install -r requirements.txt
 
-## 8.  Run buildout
+## 8.  Checkout baobab code from github
 
+1.  cd src
+2.  git clone https://github.com/BaobabLims/bika.lims.git
+3.  git clone https://github.com/BaobabLims/baobab.lims.git
+4.  git clone https://github.com/BaobabLims/graphite.theme.git
+
+## 9.  Run buildout
+
+1.  cd ..         - This is to change out of the src directory
 1.  which buildout    -->   /home/baobab/miniconda2/envs/baobab/bin/buildout
 1.  PYTHONHTTPSVERIFY=0 buildout
 
-## 9.  Start baobab
+## 10.  Start baobab
 
 1.  bin/instance fg   <br/>
 2019-09-14 09:59:44 INFO Zope Ready to handle requests
